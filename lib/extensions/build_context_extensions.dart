@@ -1,6 +1,6 @@
 import 'package:fluf/build_context_override.dart';
 import 'package:fluf/ui/breakpoint.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/rendering.dart';
 
 extension BuildContextExtensions on BuildContext {

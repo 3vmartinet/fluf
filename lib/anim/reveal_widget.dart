@@ -2,7 +2,7 @@ import 'dart:math';
 
 import 'package:fluf/anim/base_animated_widget.dart';
 import 'package:fluf/future/future_holder.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _rotateKey = "rotateKey";
 const _scaleKey = "scaleKey";

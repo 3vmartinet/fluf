@@ -1,6 +1,6 @@
 import 'dart:developer';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension ObjectScopeExtensions<T, R> on T {
   R let(R Function(T) callback) => callback(this);

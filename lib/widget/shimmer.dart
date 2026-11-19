@@ -1,5 +1,5 @@
 import 'package:fluf/paint/sliding_gradient_transform.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Shimmer extends StatefulWidget {
   static ShimmerState? of(BuildContext context) {

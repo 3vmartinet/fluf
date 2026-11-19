@@ -1,6 +1,6 @@
 import 'package:fluf/extensions/build_context_extensions.dart';
 import 'package:fluf/ui/breakpoint.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class WidgetBuilderFactory {
   static bool _uppercaseHeader = false;

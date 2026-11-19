@@ -1,6 +1,6 @@
 import 'package:fluf/extensions/object_scope_extensions.dart';
 import 'package:fluf/future/future_holder.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 typedef Animations = Map<String, Animation<double>>;
 

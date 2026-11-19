@@ -1,5 +1,5 @@
 import 'package:fluf/widget/shimmer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShimmerLoadingWidget extends StatefulWidget {
   const ShimmerLoadingWidget({

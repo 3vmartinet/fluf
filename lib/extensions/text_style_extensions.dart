@@ -1,6 +1,6 @@
 import 'dart:ui' as ui;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension TextStyleExtensions on TextStyle {
   TextStyle? bold() => copyWith(fontWeight: FontWeight.bold);

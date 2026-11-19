@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension AsyncSnapshotExtensions on AsyncSnapshot {
   bool isReady() => isComplete() && hasData && !hasError;

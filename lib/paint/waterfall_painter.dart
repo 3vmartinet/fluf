@@ -1,6 +1,6 @@
 import 'package:fluf/extensions/string_extensions.dart';
 import 'package:fluf/paint/base_painter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 const _defaultSpreadFactor = 1.5;
 

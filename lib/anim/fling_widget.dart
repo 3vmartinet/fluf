@@ -5,7 +5,7 @@ import 'package:fluf/extensions/box_constraints_extensions.dart';
 import 'package:fluf/extensions/build_context_extensions.dart';
 import 'package:fluf/extensions/object_scope_extensions.dart';
 import 'package:fluf/future/future_holder.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 const _rotateAnimation = "rotateAnimation";

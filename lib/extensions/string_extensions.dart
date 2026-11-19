@@ -2,7 +2,7 @@ import 'dart:developer';
 import 'dart:ui' as ui;
 
 import 'package:fluf/extensions/text_style_extensions.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 const _drawSize = 24.0;
